@@ -1,0 +1,82 @@
+[
+  {
+    "id": "SMS-221",
+    "customer": "Rahim Traders",
+    "phone": "8801712345678",
+    "message": "Your outstanding balance is BDT 18,500.",
+    "status": "Delivered",
+    "sent": "28 Oct 2024, 10:24 AM"
+  },
+  {
+    "id": "SMS-220",
+    "customer": "Safa Hardware",
+    "phone": "8801911223344",
+    "message": "Reminder: BDT 7,600 is due.",
+    "status": "Delivered",
+    "sent": "27 Oct 2024, 4:12 PM"
+  },
+  {
+    "id": "SMS-219",
+    "customer": "Bismillah Store",
+    "phone": "8801512345678",
+    "message": "Reminder: BDT 4,100 is due.",
+    "status": "Failed",
+    "sent": "26 Oct 2024, 11:03 AM"
+  },
+  {
+    "id": "SMS-218",
+    "customer": "Mitali Enterprise",
+    "phone": "8801819876543",
+    "message": "Payment received. Thank you.",
+    "status": "Delivered",
+    "sent": "25 Oct 2024, 2:48 PM"
+  },
+  {
+    "id": "SMS-217",
+    "customer": "Amin Stationery",
+    "phone": "8801714556677",
+    "message": "Reminder: BDT 3,200 is due.",
+    "status": "Delivered",
+    "sent": "24 Oct 2024, 9:20 AM"
+  },
+  {
+    "id": "SMS-216",
+    "customer": "City Electric",
+    "phone": "8801915667788",
+    "message": "Reminder: BDT 9,800 is due.",
+    "status": "Delivered",
+    "sent": "23 Oct 2024, 3:42 PM"
+  },
+  {
+    "id": "SMS-215",
+    "customer": "Rupa Textiles",
+    "phone": "8801619001122",
+    "message": "Reminder: BDT 11,200 is due.",
+    "status": "Failed",
+    "sent": "22 Oct 2024, 1:08 PM"
+  },
+  {
+    "id": "SMS-214",
+    "customer": "Kamal Foods",
+    "phone": "8801611223344",
+    "message": "Payment received. Thank you.",
+    "status": "Delivered",
+    "sent": "21 Oct 2024, 11:38 AM"
+  },
+  {
+    "id": "SMS-213",
+    "customer": "North Star Depot",
+    "phone": "8801812445566",
+    "message": "Reminder: BDT 5,200 is due.",
+    "status": "Delivered",
+    "sent": "20 Oct 2024, 8:44 AM"
+  },
+  {
+    "id": "SMS-212",
+    "customer": "Bengal Hardware",
+    "phone": "8801510112233",
+    "message": "Reminder: BDT 14,600 is due.",
+    "status": "Delivered",
+    "sent": "19 Oct 2024, 5:10 PM"
+  }
+]

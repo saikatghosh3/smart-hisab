@@ -1,0 +1,455 @@
+[
+  {
+    "id": "ACC-1001",
+    "name": "Rahim Traders",
+    "phone": "8801712345678",
+    "type": "Wholesale",
+    "since": "Mar 2022",
+    "summary": {
+      "totalDue": 27700,
+      "totalPaid": 138500,
+      "entries": 12,
+      "lastActivity": "28 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1048",
+        "date": "2024-10-28",
+        "type": "Due",
+        "amount": 18500,
+        "note": "October stock delivery"
+      },
+      {
+        "id": "DL-1012",
+        "date": "2024-10-05",
+        "type": "Due",
+        "amount": 9200,
+        "note": "Partial order balance"
+      },
+      {
+        "id": "DL-0998",
+        "date": "2024-09-24",
+        "type": "Paid",
+        "amount": 41800,
+        "note": "September settlement"
+      },
+      {
+        "id": "DL-0977",
+        "date": "2024-09-02",
+        "type": "Paid",
+        "amount": 31200,
+        "note": "Stock order payment"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1002",
+    "name": "Mitali Enterprise",
+    "phone": "8801819876543",
+    "type": "Retail",
+    "since": "Jan 2021",
+    "summary": {
+      "totalDue": 8900,
+      "totalPaid": 96300,
+      "entries": 18,
+      "lastActivity": "27 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1047",
+        "date": "2024-10-27",
+        "type": "Paid",
+        "amount": 12400,
+        "note": "September invoice settled"
+      },
+      {
+        "id": "DL-1043",
+        "date": "2024-10-21",
+        "type": "Due",
+        "amount": 8900,
+        "note": "Packaging materials"
+      },
+      {
+        "id": "DL-0989",
+        "date": "2024-10-09",
+        "type": "Paid",
+        "amount": 23600,
+        "note": "Bulk packaging order"
+      },
+      {
+        "id": "DL-0961",
+        "date": "2024-09-19",
+        "type": "Paid",
+        "amount": 15200,
+        "note": "Stationery restock"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1003",
+    "name": "Safa Hardware",
+    "phone": "8801911223344",
+    "type": "Hardware",
+    "since": "Nov 2023",
+    "summary": {
+      "totalDue": 7600,
+      "totalPaid": 41200,
+      "entries": 8,
+      "lastActivity": "26 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1046",
+        "date": "2024-10-26",
+        "type": "Due",
+        "amount": 7600,
+        "note": "Fasteners and fittings"
+      },
+      {
+        "id": "DL-1002",
+        "date": "2024-09-27",
+        "type": "Paid",
+        "amount": 12800,
+        "note": "Tool kit order"
+      },
+      {
+        "id": "DL-0974",
+        "date": "2024-09-11",
+        "type": "Paid",
+        "amount": 9600,
+        "note": "Plumbing supplies"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1004",
+    "name": "Nahar & Sons",
+    "phone": "8801610456789",
+    "type": "Wholesale",
+    "since": "Jun 2020",
+    "summary": {
+      "totalDue": 0,
+      "totalPaid": 87600,
+      "entries": 14,
+      "lastActivity": "24 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1045",
+        "date": "2024-10-24",
+        "type": "Paid",
+        "amount": 22800,
+        "note": "Bulk order payment"
+      },
+      {
+        "id": "DL-1006",
+        "date": "2024-10-03",
+        "type": "Paid",
+        "amount": 31400,
+        "note": "October stock"
+      },
+      {
+        "id": "DL-0984",
+        "date": "2024-09-15",
+        "type": "Paid",
+        "amount": 18200,
+        "note": "Seasonal restock"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1005",
+    "name": "Bismillah Store",
+    "phone": "8801512345678",
+    "type": "Retail",
+    "since": "Apr 2024",
+    "summary": {
+      "totalDue": 4100,
+      "totalPaid": 28900,
+      "entries": 6,
+      "lastActivity": "23 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1044",
+        "date": "2024-10-23",
+        "type": "Due",
+        "amount": 4100,
+        "note": "Weekly credit account"
+      },
+      {
+        "id": "DL-0995",
+        "date": "2024-09-26",
+        "type": "Paid",
+        "amount": 12400,
+        "note": "Shop supply order"
+      },
+      {
+        "id": "DL-0970",
+        "date": "2024-09-05",
+        "type": "Paid",
+        "amount": 8600,
+        "note": "FMCG delivery"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1006",
+    "name": "Kamal Foods",
+    "phone": "8801611223344",
+    "type": "Food",
+    "since": "Feb 2022",
+    "summary": {
+      "totalDue": 6300,
+      "totalPaid": 54400,
+      "entries": 9,
+      "lastActivity": "20 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1042",
+        "date": "2024-10-20",
+        "type": "Paid",
+        "amount": 6300,
+        "note": "Grocery order"
+      },
+      {
+        "id": "DL-1019",
+        "date": "2024-10-11",
+        "type": "Due",
+        "amount": 6300,
+        "note": "Pending grocery stock"
+      },
+      {
+        "id": "DL-1011",
+        "date": "2024-10-04",
+        "type": "Paid",
+        "amount": 19800,
+        "note": "Monthly grocery stock"
+      },
+      {
+        "id": "DL-0992",
+        "date": "2024-09-18",
+        "type": "Paid",
+        "amount": 14800,
+        "note": "Cooking oil supply"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1007",
+    "name": "Amin Stationery",
+    "phone": "8801714556677",
+    "type": "Stationery",
+    "since": "Aug 2022",
+    "summary": {
+      "totalDue": 3200,
+      "totalPaid": 24600,
+      "entries": 7,
+      "lastActivity": "19 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1041",
+        "date": "2024-10-19",
+        "type": "Due",
+        "amount": 3200,
+        "note": "Office supplies"
+      },
+      {
+        "id": "DL-0991",
+        "date": "2024-09-23",
+        "type": "Paid",
+        "amount": 11800,
+        "note": "Paper and binding"
+      },
+      {
+        "id": "DL-0966",
+        "date": "2024-09-06",
+        "type": "Paid",
+        "amount": 9600,
+        "note": "Print supplies"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1008",
+    "name": "Nawab Mart",
+    "phone": "8801812334455",
+    "type": "Wholesale",
+    "since": "Oct 2021",
+    "summary": {
+      "totalDue": 0,
+      "totalPaid": 124300,
+      "entries": 15,
+      "lastActivity": "18 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1040",
+        "date": "2024-10-18",
+        "type": "Paid",
+        "amount": 15400,
+        "note": "Monthly wholesale order"
+      },
+      {
+        "id": "DL-1005",
+        "date": "2024-10-02",
+        "type": "Paid",
+        "amount": 28600,
+        "note": "October stock"
+      },
+      {
+        "id": "DL-0981",
+        "date": "2024-09-14",
+        "type": "Paid",
+        "amount": 22400,
+        "note": "Shelf restock"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1009",
+    "name": "City Electric",
+    "phone": "8801915667788",
+    "type": "Electrical",
+    "since": "Dec 2023",
+    "summary": {
+      "totalDue": 9800,
+      "totalPaid": 33700,
+      "entries": 5,
+      "lastActivity": "17 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1039",
+        "date": "2024-10-17",
+        "type": "Due",
+        "amount": 9800,
+        "note": "Electrical fittings"
+      },
+      {
+        "id": "DL-0993",
+        "date": "2024-09-21",
+        "type": "Paid",
+        "amount": 13200,
+        "note": "Wiring materials"
+      },
+      {
+        "id": "DL-0968",
+        "date": "2024-09-03",
+        "type": "Paid",
+        "amount": 10700,
+        "note": "Switchgear supply"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1010",
+    "name": "Greenline Cafe",
+    "phone": "8801517889900",
+    "type": "Food",
+    "since": "May 2023",
+    "summary": {
+      "totalDue": 0,
+      "totalPaid": 67200,
+      "entries": 11,
+      "lastActivity": "16 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1038",
+        "date": "2024-10-16",
+        "type": "Paid",
+        "amount": 4500,
+        "note": "Cafe supplies"
+      },
+      {
+        "id": "DL-1007",
+        "date": "2024-10-01",
+        "type": "Paid",
+        "amount": 21400,
+        "note": "Kitchen stock"
+      },
+      {
+        "id": "DL-0980",
+        "date": "2024-09-13",
+        "type": "Paid",
+        "amount": 16800,
+        "note": "Coffee beans order"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1011",
+    "name": "Rupa Textiles",
+    "phone": "8801619001122",
+    "type": "Textile",
+    "since": "Jul 2021",
+    "summary": {
+      "totalDue": 11200,
+      "totalPaid": 98500,
+      "entries": 13,
+      "lastActivity": "15 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1037",
+        "date": "2024-10-15",
+        "type": "Due",
+        "amount": 11200,
+        "note": "Fabric delivery"
+      },
+      {
+        "id": "DL-1003",
+        "date": "2024-09-28",
+        "type": "Paid",
+        "amount": 35600,
+        "note": "Bale order"
+      },
+      {
+        "id": "DL-0978",
+        "date": "2024-09-10",
+        "type": "Paid",
+        "amount": 27400,
+        "note": "Dye and finish"
+      }
+    ]
+  },
+  {
+    "id": "ACC-1012",
+    "name": "Hasan Pharmacy",
+    "phone": "8801710334455",
+    "type": "Pharmacy",
+    "since": "Jan 2024",
+    "summary": {
+      "totalDue": 0,
+      "totalPaid": 52800,
+      "entries": 10,
+      "lastActivity": "14 Oct 2024"
+    },
+    "transactions": [
+      {
+        "id": "DL-1036",
+        "date": "2024-10-14",
+        "type": "Paid",
+        "amount": 7600,
+        "note": "Medical supplies"
+      },
+      {
+        "id": "DL-1009",
+        "date": "2024-10-05",
+        "type": "Paid",
+        "amount": 18800,
+        "note": "Medicine stock"
+      },
+      {
+        "id": "DL-0986",
+        "date": "2024-09-17",
+        "type": "Paid",
+        "amount": 14200,
+        "note": "Pharmacy restock"
+      }
+    ]
+  }
+]

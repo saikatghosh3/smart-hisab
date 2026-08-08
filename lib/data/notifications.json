@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "type": "payment",
+    "title": "Payment recorded",
+    "detail": "Mitali Enterprise paid BDT 12,400.",
+    "time": "12 min ago",
+    "unread": true
+  },
+  {
+    "id": 2,
+    "type": "delivered",
+    "title": "Reminder delivered",
+    "detail": "SMS-221 was delivered to Rahim Traders.",
+    "time": "38 min ago",
+    "unread": true
+  },
+  {
+    "id": 3,
+    "type": "failed",
+    "title": "Delivery failed",
+    "detail": "SMS-219 needs a retry.",
+    "time": "2 hours ago",
+    "unread": true
+  },
+  {
+    "id": 4,
+    "type": "report",
+    "title": "Monthly report ready",
+    "detail": "Your October collection summary is available.",
+    "time": "Yesterday",
+    "unread": false
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "DL-1048",
+    "customer": "Rahim Traders",
+    "phone": "8801712345678",
+    "amount": 18500,
+    "status": "Due",
+    "date": "2024-10-28",
+    "note": "October stock delivery"
+  },
+  {
+    "id": "DL-1047",
+    "customer": "Mitali Enterprise",
+    "phone": "8801819876543",
+    "amount": 12400,
+    "status": "Paid",
+    "date": "2024-10-27",
+    "note": "September invoice settled"
+  },
+  {
+    "id": "DL-1046",
+    "customer": "Safa Hardware",
+    "phone": "8801911223344",
+    "amount": 7600,
+    "status": "Due",
+    "date": "2024-10-26",
+    "note": "Fasteners and fittings"
+  },
+  {
+    "id": "DL-1045",
+    "customer": "Nahar & Sons",
+    "phone": "8801610456789",
+    "amount": 22800,
+    "status": "Paid",
+    "date": "2024-10-24",
+    "note": "Bulk order payment"
+  },
+  {
+    "id": "DL-1044",
+    "customer": "Bismillah Store",
+    "phone": "8801512345678",
+    "amount": 4100,
+    "status": "Due",
+    "date": "2024-10-23",
+    "note": "Weekly credit account"
+  },
+  {
+    "id": "DL-1043",
+    "customer": "Mitali Enterprise",
+    "phone": "8801819876543",
+    "amount": 8900,
+    "status": "Due",
+    "date": "2024-10-21",
+    "note": "Packaging materials"
+  },
+  {
+    "id": "DL-1042",
+    "customer": "Kamal Foods",
+    "phone": "8801611223344",
+    "amount": 6300,
+    "status": "Paid",
+    "date": "2024-10-20",
+    "note": "Grocery order"
+  },
+  {
+    "id": "DL-1041",
+    "customer": "Amin Stationery",
+    "phone": "8801714556677",
+    "amount": 3200,
+    "status": "Due",
+    "date": "2024-10-19",
+    "note": "Office supplies"
+  },
+  {
+    "id": "DL-1040",
+    "customer": "Nawab Mart",
+    "phone": "8801812334455",
+    "amount": 15400,
+    "status": "Paid",
+    "date": "2024-10-18",
+    "note": "Monthly wholesale order"
+  },
+  {
+    "id": "DL-1039",
+    "customer": "City Electric",
+    "phone": "8801915667788",
+    "amount": 9800,
+    "status": "Due",
+    "date": "2024-10-17",
+    "note": "Electrical fittings"
+  },
+  {
+    "id": "DL-1038",
+    "customer": "Greenline Cafe",
+    "phone": "8801517889900",
+    "amount": 4500,
+    "status": "Paid",
+    "date": "2024-10-16",
+    "note": "Cafe supplies"
+  },
+  {
+    "id": "DL-1037",
+    "customer": "Rupa Textiles",
+    "phone": "8801619001122",
+    "amount": 11200,
+    "status": "Due",
+    "date": "2024-10-15",
+    "note": "Fabric delivery"
+  },
+  {
+    "id": "DL-1036",
+    "customer": "Hasan Pharmacy",
+    "phone": "8801710334455",
+    "amount": 7600,
+    "status": "Paid",
+    "date": "2024-10-14",
+    "note": "Medical supplies"
+  },
+  {
+    "id": "DL-1035",
+    "customer": "North Star Depot",
+    "phone": "8801812445566",
+    "amount": 5200,
+    "status": "Due",
+    "date": "2024-10-12",
+    "note": "Depot account"
+  },
+  {
+    "id": "DL-1034",
+    "customer": "Maa Enterprise",
+    "phone": "8801916778899",
+    "amount": 8700,
+    "status": "Paid",
+    "date": "2024-10-10",
+    "note": "October settlement"
+  },
+  {
+    "id": "DL-1033",
+    "customer": "Bengal Hardware",
+    "phone": "8801510112233",
+    "amount": 14600,
+    "status": "Due",
+    "date": "2024-10-08",
+    "note": "Tools and hardware"
+  }
+]
