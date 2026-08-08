@@ -111,6 +111,7 @@ button:disabled {
   font-size: 19px;
   font-weight: 800;
   letter-spacing: -0.04em;
+  white-space: nowrap;
   background: linear-gradient(92deg, #ffffff 5%, #8fe3c4 55%, #3f9c83 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -124,6 +125,7 @@ button:disabled {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: #71858f;
+  white-space: nowrap;
 }
 
 .workspace {
@@ -967,6 +969,22 @@ td {
   font-size: 11px;
 }
 
+.notification-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.notification-close {
+  color: #8a959c;
+}
+
+.notification-close:hover {
+  background: #eef1f3;
+  color: #34434b;
+}
+
 .text-button {
   border: 0;
   padding: 0;
@@ -1563,11 +1581,12 @@ td {
   }
 }
 
-@media (max-width: 760px) and (min-width: 451px) {
+@media (max-width: 760px) {
   .sidebar {
     display: flex;
     position: fixed;
     inset: 0 auto 0 0;
+    width: min(300px, 88vw);
     z-index: 20;
     transform: translateX(-100%);
     transition: transform 0.2s ease;

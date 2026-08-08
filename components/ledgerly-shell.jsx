@@ -142,11 +142,20 @@ function Notifications({ onClose }) {
               : 'You are all caught up'}
           </span>
         </div>
-        {unreadCount > 0 && (
-          <button className="text-button" onClick={markAllRead}>
-            Mark all read
+        <div className="notification-head-actions">
+          {unreadCount > 0 && (
+            <button className="text-button" onClick={markAllRead}>
+              Mark all read
+            </button>
+          )}
+          <button
+            className="icon-button notification-close"
+            onClick={onClose}
+            aria-label="Close notifications"
+          >
+            <X size={16} />
           </button>
-        )}
+        </div>
       </div>
 
       <div className="notification-list">
